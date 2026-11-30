@@ -1,0 +1,5 @@
+<svg aria-hidden="true" viewBox="0 0 40 46" xmlns="http://www.w3.org/2000/svg">
+	<path d="m6 6 7 4 7-8 7 8 7-4-3.5 12h-21L6 6Z" fill="#c6ad85" />
+	<path d="M10 20h20" stroke="#1a1a1a" stroke-opacity=".7" stroke-width="1.2" />
+	<text x="20" y="44" fill="#c6ad85" font-family="Georgia, serif" font-size="31" font-weight="700" text-anchor="middle">D</text>
+</svg>
